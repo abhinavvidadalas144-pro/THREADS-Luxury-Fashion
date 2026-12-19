@@ -1,0 +1,36 @@
+:root {
+  /* Core Brand Palette */
+  --color-forest: #17271f;
+  --color-forest-deep: #0f1b15;
+  --color-ivory: #f7f4ee;
+  --color-cream: #efeae0;
+  --color-charcoal: #151617;
+  --color-obsidian: #0d0e0f;
+  --color-stone: #c7bdb0;
+  --color-stone-muted: #8c857b;
+  --color-taupe: #6f685f;
+  --color-studio-card: #f3f3f3;
+  --color-white: #ffffff;
+
+  /* Hairlines & Dividers */
+  --border-light: rgba(21, 22, 23, 0.12);
+  --border-subtle: rgba(21, 22, 23, 0.08);
+  --border-inverse: rgba(247, 244, 238, 0.18);
+
+  /* Typography */
+  --font-display: 'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout Rhythm */
+  --header-height: 72px;
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+  --section-space: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-cinema: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-slide: 950ms;
+  --duration-reveal: 750ms;
+}
